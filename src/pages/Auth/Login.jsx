@@ -53,7 +53,7 @@ const Login = () => {
 
 
     return (
-        <div className="min-h-screen flex items-center justify-center bg-[#0a0a0f] px-4 relative overflow-hidden">
+        <div className="min-h-screen flex items-center justify-center bg-[#666666] px-4 relative overflow-hidden">
 
             {/* Background blobs */}
             <div className="absolute inset-0 pointer-events-none">
@@ -63,13 +63,13 @@ const Login = () => {
             </div>
 
             {/* Card */}
-            <div className="relative z-10 w-full max-w-md bg-white/4 border border-white/8 rounded-2xl p-8 backdrop-blur-xl shadow-2xl">
+            <div className="relative z-10 w-full max-w-md bg-black/50 border border-white/8 rounded-xl p-8 backdrop-blur-xl shadow-2xl">
 
                 {/* Logo */}
                 <div className="flex items-center justify-center gap-2 mb-6">
                     <span className="text-2xl text-violet-400" style={{ display: 'inline-block', animation: 'spin 6s linear infinite' }}>✦</span>
                     <span className="text-xl font-bold tracking-widest bg-gradient-to-r from-violet-400 to-indigo-400 bg-clip-text text-transparent">
-                        TODO APP
+                        Login
                     </span>
                 </div>
 
